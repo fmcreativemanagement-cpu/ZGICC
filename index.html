@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zamboanga Green Innovation Consumers Cooperative (ZGICC) — Empowering Communities Through Sustainable Enterprise. Cooperative marketplace for eco-friendly local products in Zamboanga, Mindanao." />
+  <meta name="keywords" content="ZGICC, Zamboanga cooperative, green products, sustainable, eco-friendly, ZGIH, consumers cooperative, Mindanao" />
+  <meta property="og:title" content="ZGICC — Zamboanga Green Innovation Consumers Cooperative" />
+  <meta property="og:description" content="Empowering Communities Through Sustainable Enterprise" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1a5c2e" />
+  <title>ZGICC — Zamboanga Green Innovation Consumers Cooperative</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Zamboanga Green Innovation Consumers Cooperative",
+    "alternateName": "ZGICC",
+    "description": "A consumers cooperative empowering communities through sustainable enterprise in Zamboanga, Mindanao, Philippines.",
+    "url": "https://zgicc.coop",
+    "email": "info@zgicc.coop",
+    "areaServed": "Zamboanga, Mindanao, Philippines"
+  }
+  </script>
+</head>
+<body>
+
+<!-- Skip Link -->
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<!-- ============================================================
+     ANNOUNCEMENT BANNER
+     ============================================================ -->
+<div id="announcement-banner" class="announcement-banner" role="banner">
+  <span>🌿</span>
+  <span><strong>Now Organizing Members:</strong> ZGICC is currently completing its CDA registration. Be among our founding members!</span>
+  <button id="banner-close" class="banner-close" aria-label="Close announcement">&times;</button>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo" onclick="navigateTo('home'); return false;" aria-label="ZGICC Home">
+      <img src="assets/logo.jpg" alt="ZGICC Logo" loading="eager" />
+      <div class="nav-logo-text">
+        ZGICC
+        <span>Consumers Cooperative</span>
+      </div>
+    </a>
+
+    <div class="nav-links" role="list">
+      <a class="nav-link" data-page="home"       href="#home"       onclick="navigateTo('home');return false;"       role="listitem">Home</a>
+      <a class="nav-link" data-page="about"      href="#about"      onclick="navigateTo('about');return false;"      role="listitem">About</a>
+      <a class="nav-link" data-page="membership" href="#membership" onclick="navigateTo('membership');return false;" role="listitem">Membership</a>
+      <a class="nav-link" data-page="products"   href="#products"   onclick="navigateTo('products');return false;"   role="listitem">Products</a>
+      <a class="nav-link" data-page="programs"   href="#programs"   onclick="navigateTo('programs');return false;"   role="listitem">Programs</a>
+      <a class="nav-link" data-page="partners"   href="#partners"   onclick="navigateTo('partners');return false;"   role="listitem">Partners</a>
+      <a class="nav-link" data-page="news"       href="#news"       onclick="navigateTo('news');return false;"       role="listitem">News</a>
+      <a class="nav-link" data-page="faq"        href="#faq"        onclick="navigateTo('faq');return false;"        role="listitem">FAQ</a>
+      <a class="nav-link" data-page="contact"    href="#contact"    onclick="navigateTo('contact');return false;"    role="listitem">Contact</a>
+    </div>
+
+    <a class="nav-cta" href="#membership" onclick="navigateTo('membership');return false;">Become a Member</a>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div id="mobile-nav" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+  <a class="mobile-nav-link" data-page="home"       onclick="navigateTo('home');return false;"       href="#home">🏠 Home</a>
+  <a class="mobile-nav-link" data-page="about"      onclick="navigateTo('about');return false;"      href="#about">🌿 About</a>
+  <a class="mobile-nav-link" data-page="membership" onclick="navigateTo('membership');return false;" href="#membership">🤝 Membership</a>
+  <a class="mobile-nav-link" data-page="products"   onclick="navigateTo('products');return false;"   href="#products">🛒 Products</a>
+  <a class="mobile-nav-link" data-page="programs"   onclick="navigateTo('programs');return false;"   href="#programs">📋 Programs</a>
+  <a class="mobile-nav-link" data-page="partners"   onclick="navigateTo('partners');return false;"   href="#partners">🌐 Partners</a>
+  <a class="mobile-nav-link" data-page="news"       onclick="navigateTo('news');return false;"       href="#news">📰 News</a>
+  <a class="mobile-nav-link" data-page="faq"        onclick="navigateTo('faq');return false;"        href="#faq">❓ FAQ</a>
+  <a class="mobile-nav-link" data-page="contact"    onclick="navigateTo('contact');return false;"    href="#contact">📞 Contact</a>
+  <div class="mobile-nav-cta">
+    <a class="btn btn-primary" onclick="navigateTo('membership');return false;" href="#membership" style="width:100%;justify-content:center;">Become a Member</a>
+  </div>
+</div>
+
+<main id="main-content">
+
+<!-- ============================================================
+     HOME PAGE
+     ============================================================ -->
+<section id="page-home" class="page-section active" aria-label="Home">
+
+  <!-- Hero -->
+  <section id="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">🌱 Zamboanga's Green Cooperative</div>
+          <h1 class="hero-title" id="hero-title">
+            Building <span class="accent">Sustainable</span><br>
+            Communities Through<br>
+            Cooperative Enterprise
+          </h1>
+          <p class="hero-subtitle">
+            Connecting local producers, innovative green products, and responsible consumers to create lasting environmental and economic impact across Mindanao.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary btn-lg" href="#membership" onclick="navigateTo('membership');return false;">
+              🤝 Become a Member
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#products" onclick="navigateTo('products');return false;">
+              🛍️ Shop Products
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-value">2025</div>
+              <div class="stat-label">Year Founded</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">5+</div>
+              <div class="stat-label">Product Lines</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">100%</div>
+              <div class="stat-label">Community-Owned</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">0₵</div>
+              <div class="stat-label">Carbon Goal</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-cards-grid">
+            <div class="hero-card featured">
+              <div class="hero-card-icon">🏘️</div>
+              <div>
+                <div class="hero-card-title">Community-Owned Cooperative</div>
+                <div class="hero-card-text">Every member owns a share of the cooperative. Profits return to the community.</div>
+                <span class="hero-card-pill">Members Own This</span>
+              </div>
+            </div>
+            <div class="hero-card">
+              <div class="hero-card-icon">🌿</div>
+              <div class="hero-card-title">Green Products</div>
+              <div class="hero-card-text">Eco-certified goods from local artisans and innovators.</div>
+            </div>
+            <div class="hero-card">
+              <div class="hero-card-icon">💡</div>
+              <div class="hero-card-title">ZGIH Innovation</div>
+              <div class="hero-card-text">Powered by Zamboanga Green Innovation Hub research.</div>
+            </div>
+            <div class="hero-card">
+              <div class="hero-card-icon">♻️</div>
+              <div class="hero-card-title">Circular Economy</div>
+              <div class="hero-card-text">Zero-waste products, upcycled materials, sustainable supply chains.</div>
+            </div>
+            <div class="hero-card">
+              <div class="hero-card-icon">🌾</div>
+              <div class="hero-card-title">Local Livelihoods</div>
+              <div class="hero-card-text">Every purchase supports Zamboanga families and local producers.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" onclick="document.querySelector('.partnership-strip').scrollIntoView({behavior:'smooth'})" aria-hidden="true">
+      <span>↓</span>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Partnership Strip -->
+  <div class="partnership-strip">
+    <div class="container partnership-inner">
+      <p>🤝 ZGICC is the commercial arm of the <strong>Zamboanga Green Innovation Hub (ZGIH)</strong> — bringing innovative sustainable products from the lab to your community.</p>
+      <a href="#about" class="partnership-link" onclick="navigateTo('about');return false;">Learn about our partnership →</a>
+    </div>
+  </div>
+
+  <!-- Featured Product Categories -->
+  <section class="section-pad" aria-labelledby="cats-title">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Our Products</div>
+        <h2 class="text-h2" id="cats-title">Sustainable Products for Every Need</h2>
+        <div class="divider center"></div>
+        <p>From construction materials to artisan food products — all sourced locally, produced sustainably, and delivered with purpose.</p>
+      </div>
+      <div class="categories-grid reveal reveal-delay-1">
+        <div class="category-card" onclick="navigateTo('products');state.activeCategory='construction';" style="cursor:pointer;" role="button" tabindex="0" aria-label="Browse construction materials">
+          <div class="category-card-bg" style="background: linear-gradient(135deg, #5a3e1b, #8B6914);"></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-card-icon">🏗️</div>
+            <div class="category-card-name">Construction Materials</div>
+            <div class="category-card-count">Eco-certified building products</div>
+            <span class="category-card-btn">Explore →</span>
+          </div>
+        </div>
+        <div class="category-card" onclick="navigateTo('products');state.activeCategory='fashion';" style="cursor:pointer;" role="button" tabindex="0" aria-label="Browse fashion products">
+          <div class="category-card-bg" style="background: linear-gradient(135deg, #5c4a3a, #a0785a);"></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-card-icon">👜</div>
+            <div class="category-card-name">Fashion & Accessories</div>
+            <div class="category-card-count">Handwoven & natural fiber goods</div>
+            <span class="category-card-btn">Explore →</span>
+          </div>
+        </div>
+        <div class="category-card" onclick="navigateTo('products');state.activeCategory='decor';" style="cursor:pointer;" role="button" tabindex="0" aria-label="Browse decor products">
+          <div class="category-card-bg" style="background: linear-gradient(135deg, #2a5c3a, #4a8a5e);"></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-card-icon">🎋</div>
+            <div class="category-card-name">Home Decor</div>
+            <div class="category-card-count">Artisan bamboo & natural decor</div>
+            <span class="category-card-btn">Explore →</span>
+          </div>
+        </div>
+        <div class="category-card" onclick="navigateTo('products');state.activeCategory='food';" style="cursor:pointer;" role="button" tabindex="0" aria-label="Browse food products">
+          <div class="category-card-bg" style="background: linear-gradient(135deg, #5a3e00, #d4a017);"></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-card-icon">🌾</div>
+            <div class="category-card-name">Food Products</div>
+            <div class="category-card-count">Organic & locally-farmed foods</div>
+            <span class="category-card-btn">Explore →</span>
+          </div>
+        </div>
+        <div class="category-card" onclick="navigateTo('products');state.activeCategory='giveaways';" style="cursor:pointer;" role="button" tabindex="0" aria-label="Browse corporate giveaways">
+          <div class="category-card-bg" style="background: linear-gradient(135deg, #0d3318, #2d7a4e);"></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-content">
+            <div class="category-card-icon">🎁</div>
+            <div class="category-card-name">Corporate Giveaways</div>
+            <div class="category-card-count">Branded eco-friendly gifts</div>
+            <span class="category-card-btn">Explore →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Join ZGICC -->
+  <section class="section-pad bg-gray-50" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Member Benefits</div>
+        <h2 class="text-h2" id="why-title">Why Join ZGICC?</h2>
+        <div class="divider center"></div>
+        <p>Membership in ZGICC is more than a transaction — it's ownership in a community-powered movement for sustainable change.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">💰</div>
+          <div class="feature-title">Exclusive Member Discounts</div>
+          <p class="feature-text">Members enjoy priority pricing on all cooperative products and first access to new product launches.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">🏛️</div>
+          <div class="feature-title">Community Ownership</div>
+          <p class="feature-text">As a cooperative member, you literally co-own the enterprise. One member, one vote — true democratic governance.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">📈</div>
+          <div class="feature-title">Profit Sharing</div>
+          <p class="feature-text">Subject to cooperative policies, members may receive patronage dividends based on the cooperative's performance.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">🌿</div>
+          <div class="feature-title">Support Local Livelihood</div>
+          <p class="feature-text">Your membership directly creates economic opportunities for local producers, artisans, and farming families.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">♻️</div>
+          <div class="feature-title">Access to Green Products</div>
+          <p class="feature-text">Get first access to ZGIH-developed sustainable products — from eco-construction to organic food.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">📚</div>
+          <div class="feature-title">Training & Development</div>
+          <p class="feature-text">Free or subsidized access to cooperative education programs, livelihood training, and business development workshops.</p>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <a class="btn btn-primary btn-lg" href="#membership" onclick="navigateTo('membership');return false;">🤝 Join the Cooperative</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="values-section section-pad" aria-labelledby="values-title">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label dark">Our Values</div>
+        <h2 class="text-h2 text-white" id="values-title">Principles We Stand By</h2>
+        <div class="divider center gold"></div>
+        <p style="color:rgba(255,255,255,0.65);">Every product sold, every member enrolled, every program launched is guided by these core cooperative values.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-icon">🌍</div>
+          <div class="value-title">Sustainability First</div>
+          <p class="value-text">Environmental responsibility is not an afterthought — it is the foundation of every business decision we make.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-icon">🔍</div>
+          <div class="value-title">Full Transparency</div>
+          <p class="value-text">Members have the right to know how funds are used, how products are sourced, and how the cooperative is run.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-icon">🤝</div>
+          <div class="value-title">Inclusive Growth</div>
+          <p class="value-text">We prioritize marginalized communities, women, and indigenous groups in our membership and livelihood programs.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-4">
+          <div class="value-icon">💡</div>
+          <div class="value-title">Innovation</div>
+          <p class="value-text">In partnership with ZGIH, we continuously develop and bring cutting-edge sustainable solutions to market.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <div class="trust-section">
+    <div class="container trust-inner">
+      <div class="trust-item"><span class="trust-icon">🏛️</span> CDA Registration In Process</div>
+      <div class="trust-item"><span class="trust-icon">🤝</span> Cooperative-Owned Enterprise</div>
+      <div class="trust-item"><span class="trust-icon">🌿</span> Certified Sustainable Products</div>
+      <div class="trust-item"><span class="trust-icon">🇵🇭</span> 100% Filipino-Made</div>
+      <div class="trust-item"><span class="trust-icon">♻️</span> Zero-Waste Commitment</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section" aria-label="Call to action">
+    <div class="container cta-inner">
+      <h2>Ready to Join the Movement?</h2>
+      <p>Become a founding member of ZGICC and help shape the future of sustainable enterprise in Zamboanga.</p>
+      <div class="cta-buttons">
+        <a class="btn btn-secondary btn-lg" href="#membership" onclick="navigateTo('membership');return false;">🤝 Become a Member</a>
+        <a class="btn btn-gold btn-lg" href="#contact" onclick="navigateTo('contact');return false;">📞 Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-home -->
+
+
+<!-- ============================================================
+     ABOUT PAGE
+     ============================================================ -->
+<section id="page-about" class="page-section" aria-label="About ZGICC">
+
+  <div class="about-hero">
+    <div class="container">
+      <div class="section-label dark">About ZGICC</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Our Story, Mission & Vision</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.1rem;max-width:600px;margin:0 auto;">A cooperative founded on the belief that sustainable enterprise and community empowerment go hand in hand.</p>
+    </div>
+  </div>
+
+  <div class="section-pad">
+    <div class="container">
+
+      <!-- CDA Notice -->
+      <div class="notice-box reveal">
+        <h4>📋 Registration Status</h4>
+        <p>The Zamboanga Green Innovation Consumers Cooperative (ZGICC) is currently completing its registration process with the Cooperative Development Authority (CDA). While awaiting approval, the cooperative continues to organize its members, develop sustainable livelihood opportunities, and prepare products and services for public launch.</p>
+      </div>
+
+      <!-- Mission & Vision -->
+      <div class="about-grid reveal mt-12">
+        <div>
+          <div class="section-label">Who We Are</div>
+          <h2 class="text-h2">Empowering Communities Through Cooperative Ownership</h2>
+          <div class="divider"></div>
+          <p class="text-lg" style="color:var(--gray-600);margin-bottom:24px;">ZGICC was established as the commercial and distribution arm of the Zamboanga Green Innovation Hub (ZGIH). While ZGIH focuses on developing innovative sustainable products, ZGICC brings them to market while creating meaningful livelihood opportunities for local communities.</p>
+          <p style="color:var(--gray-600);line-height:1.8;">As a consumers cooperative, ZGICC follows the internationally recognized cooperative principles — ensuring that every member has a voice, every profit serves the community, and every product sold advances the cause of environmental stewardship.</p>
+        </div>
+        <div class="about-visual">
+          <div style="text-align:center;padding:40px;">
+            <div style="font-size:5rem;margin-bottom:20px;">🌿</div>
+            <h3 style="color:var(--green-800);font-weight:800;font-size:1.5rem;margin-bottom:12px;">Established 2025</h3>
+            <p style="color:var(--green-700);font-size:0.95rem;">Zamboanga City, Mindanao</p>
+            <div style="margin-top:24px;padding:16px;background:white;border-radius:12px;box-shadow:var(--shadow-md);">
+              <div style="font-size:0.78rem;color:var(--gray-400);text-transform:uppercase;letter-spacing:0.06em;font-weight:600;">Tagline</div>
+              <div style="font-weight:700;color:var(--green-800);font-style:italic;margin-top:4px;">"Empowering Communities Through Sustainable Enterprise"</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission & Vision Cards -->
+      <div class="features-grid mt-12 reveal">
+        <div class="feature-card" style="border-top:4px solid var(--green-600);">
+          <div class="feature-icon">🎯</div>
+          <div class="feature-title">Our Mission</div>
+          <p class="feature-text">To empower communities by providing sustainable livelihood opportunities, supporting local producers, promoting environmentally responsible products, and creating a cooperative marketplace that benefits both members and consumers.</p>
+        </div>
+        <div class="feature-card" style="border-top:4px solid var(--gold);">
+          <div class="feature-icon">🔭</div>
+          <div class="feature-title">Our Vision</div>
+          <p class="feature-text">To become the leading green consumers cooperative in Mindanao, promoting innovation, sustainability, and inclusive economic growth — a model that other cooperatives can learn from.</p>
+        </div>
+        <div class="feature-card" style="border-top:4px solid var(--emerald);">
+          <div class="feature-icon">⭐</div>
+          <div class="feature-title">Our Core Values</div>
+          <p class="feature-text">Sustainability, Transparency, Community Ownership, Innovation, Inclusivity, Environmental Responsibility, and Cooperative Democracy guide every decision we make.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cooperative Principles -->
+  <section class="section-pad bg-gray-50">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Foundations</div>
+        <h2 class="text-h2">Cooperative Principles</h2>
+        <div class="divider center"></div>
+        <p>ZGICC operates under the seven internationally recognized cooperative principles established by the International Co-operative Alliance (ICA).</p>
+      </div>
+      <div class="principles-list reveal">
+        <div class="principle-item">
+          <div class="principle-num">1</div>
+          <div class="principle-content">
+            <h5>Voluntary & Open Membership</h5>
+            <p>Open to all who can use our services and willing to accept membership responsibilities, without gender, social, racial, political or religious discrimination.</p>
+          </div>
+        </div>
+        <div class="principle-item">
+          <div class="principle-num">2</div>
+          <div class="principle-content">
+            <h5>Democratic Member Control</h5>
+            <p>Members actively participate in policy-setting and decision-making. One member, one vote — regardless of capital contribution.</p>
+          </div>
+        </div>
+        <div class="principle-item">
+          <div class="principle-num">3</div>
+          <div class="principle-content">
+            <h5>Member Economic Participation</h5>
+            <p>Members contribute equitably and democratically control the cooperative's capital. Surpluses benefit members and the community.</p>
+          </div>
+        </div>
+        <div class="principle-item">
+          <div class="principle-num">4</div>
+          <div class="principle-content">
+            <h5>Autonomy & Independence</h5>
+            <p>ZGICC is a self-help organization controlled by its members, maintaining cooperative independence in all partnerships.</p>
+          </div>
+        </div>
+        <div class="principle-item">
+          <div class="principle-num">5</div>
+          <div class="principle-content">
+            <h5>Education, Training & Information</h5>
+            <p>We provide education and training for members, elected representatives, and employees to effectively contribute to cooperative development.</p>
+          </div>
+        </div>
+        <div class="principle-item">
+          <div class="principle-num">6</div>
+          <div class="principle-content">
+            <h5>Cooperation Among Cooperatives</h5>
+            <p>ZGICC works with other cooperatives at local, national and international levels to strengthen the cooperative movement.</p>
+          </div>
+        </div>
+        <div class="principle-item">
+          <div class="principle-num">7</div>
+          <div class="principle-content">
+            <h5>Concern for Community</h5>
+            <p>Working for sustainable development of communities through policies approved by our members — people before profit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZGIH Partnership -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="zgih-partnership-box reveal">
+        <div class="section-label">Strategic Partnership</div>
+        <h2 class="text-h2" style="margin-bottom:16px;">Our Relationship with ZGIH</h2>
+        <div class="divider"></div>
+        <div class="about-grid" style="margin-top:32px;">
+          <div>
+            <p style="color:var(--gray-600);line-height:1.8;margin-bottom:20px;">The <strong>Zamboanga Green Innovation Hub (ZGIH)</strong> is the research and development arm focused on creating innovative sustainable products and technologies for the benefit of local communities.</p>
+            <p style="color:var(--gray-600);line-height:1.8;margin-bottom:20px;">ZGICC serves as the <strong>commercial and distribution partner</strong> — organizing members, marketing products developed by ZGIH, and ensuring that the economic benefits reach local producers and communities.</p>
+            <p style="color:var(--gray-600);line-height:1.8;">While ZGIH innovates, ZGICC commercializes — creating a powerful ecosystem where sustainability meets economic empowerment. Both organizations remain independent but deeply complementary.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div style="background:white;border:1.5px solid var(--green-200);border-radius:16px;padding:24px;">
+              <div style="font-size:2rem;margin-bottom:12px;">🔬</div>
+              <h4 style="color:var(--green-800);font-weight:700;margin-bottom:8px;">ZGIH Role</h4>
+              <p style="font-size:0.88rem;color:var(--gray-600);">Research, Innovation, Product Development, Technology Transfer</p>
+            </div>
+            <div style="background:linear-gradient(135deg,var(--green-700),var(--green-600));border-radius:16px;padding:24px;color:white;">
+              <div style="font-size:2rem;margin-bottom:12px;">🛒</div>
+              <h4 style="font-weight:700;margin-bottom:8px;">ZGICC Role</h4>
+              <p style="font-size:0.88rem;opacity:0.85;">Marketing, Distribution, Sales, Livelihood, Cooperative Marketplace</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organizational Structure -->
+  <section class="section-pad bg-gray-50">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Governance</div>
+        <h2 class="text-h2">Organizational Structure</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="org-chart reveal">
+        <div class="org-node">General Assembly (All Members)</div>
+        <div style="width:2px;height:32px;background:var(--green-300);margin:0 auto;"></div>
+        <div class="org-row">
+          <div class="org-branch">
+            <div class="org-child">Board of Directors</div>
+            <div class="org-line"></div>
+            <div class="org-child">General Manager</div>
+          </div>
+          <div style="width:80px;height:2px;background:var(--green-200);margin-top:20px;"></div>
+          <div class="org-branch">
+            <div class="org-child">Audit Committee</div>
+          </div>
+          <div style="width:80px;height:2px;background:var(--green-200);margin-top:20px;"></div>
+          <div class="org-branch">
+            <div class="org-child">Ethics Committee</div>
+          </div>
+        </div>
+        <div style="width:2px;height:32px;background:var(--green-300);margin:16px auto 0;"></div>
+        <div class="org-row" style="flex-wrap:wrap;gap:12px;">
+          <div class="org-child">Operations</div>
+          <div class="org-child">Finance</div>
+          <div class="org-child">Marketing</div>
+          <div class="org-child">Programs</div>
+          <div class="org-child">Livelihood</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-about -->
+
+
+<!-- ============================================================
+     MEMBERSHIP PAGE
+     ============================================================ -->
+<section id="page-membership" class="page-section" aria-label="Membership">
+
+  <div class="membership-hero">
+    <div class="container">
+      <div class="section-label dark">Membership</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Join the Cooperative</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.1rem;max-width:580px;margin:0 auto;">Become a co-owner of a sustainable enterprise that puts people and the planet first. ZGICC membership is open to all who believe in cooperative values.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Member Types</div>
+        <h2 class="text-h2">Choose Your Membership</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="membership-types reveal">
+        <div class="membership-card featured">
+          <div class="membership-badge">Most Popular</div>
+          <div class="membership-icon">🌟</div>
+          <h3>Regular Member</h3>
+          <p class="desc">Full cooperative membership with voting rights, profit-sharing participation, and all cooperative benefits. This is the primary membership type for individuals who want full ownership and voice in the cooperative.</p>
+          <ul class="benefit-list">
+            <li>Full voting rights in the General Assembly</li>
+            <li>Eligible for profit sharing (patronage dividends)</li>
+            <li>Member discounts on all cooperative products</li>
+            <li>Can be elected to the Board of Directors</li>
+            <li>Access to cooperative education and training programs</li>
+            <li>Priority access to livelihood programs</li>
+            <li>Participation in cooperative events and programs</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact" onclick="navigateTo('contact');return false;">Apply as Regular Member</a>
+        </div>
+        <div class="membership-card">
+          <div class="membership-icon">🤝</div>
+          <h3>Associate Member</h3>
+          <p class="desc">A limited membership option for individuals or organizations who wish to support ZGICC's mission and access cooperative products, but are not yet ready for full membership responsibilities.</p>
+          <ul class="benefit-list">
+            <li>Access to cooperative products and services</li>
+            <li>Participation in educational programs</li>
+            <li>Can attend General Assembly (non-voting)</li>
+            <li>Member pricing on select products</li>
+            <li>Support the cooperative's mission</li>
+            <li>Priority path to Regular Membership</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact" onclick="navigateTo('contact');return false;">Apply as Associate Member</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Apply -->
+  <section class="section-pad bg-gray-50">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Process</div>
+        <h2 class="text-h2">How to Become a Member</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="steps-grid reveal">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div class="step-title">Submit Inquiry</div>
+          <p class="step-text">Fill out the membership inquiry form on our Contact page or visit our office to express your intent to join.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div class="step-title">Attend Orientation</div>
+          <p class="step-text">Attend a mandatory Pre-Membership Education Seminar (PMES) to understand cooperative principles and your rights as a member.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div class="step-title">Submit Documents</div>
+          <p class="step-text">Prepare and submit the required documents along with your completed membership application form.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <div class="step-title">Welcome Aboard</div>
+          <p class="step-text">Upon approval by the Board, pay your membership fee and share capital, and receive your official membership certificate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Requirements -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Requirements</div>
+        <h2 class="text-h2">Membership Requirements</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="requirements-grid reveal">
+        <div class="req-card">
+          <h5>📋 Basic Eligibility</h5>
+          <ul>
+            <li>Filipino citizen, 18 years old and above</li>
+            <li>Must be a consumer of cooperative goods/services</li>
+            <li>Must subscribe to at least one share of stock</li>
+            <li>Willingness to uphold cooperative principles</li>
+          </ul>
+        </div>
+        <div class="req-card">
+          <h5>📄 Required Documents</h5>
+          <ul>
+            <li>Completed Membership Application Form</li>
+            <li>2×2 ID photo (2 copies)</li>
+            <li>Valid government-issued ID</li>
+            <li>Proof of address</li>
+            <li>PMES Certificate of Completion</li>
+          </ul>
+        </div>
+        <div class="req-card">
+          <h5>💳 Financial Obligations</h5>
+          <ul>
+            <li>Membership fee (amount to be announced)</li>
+            <li>Initial share capital subscription</li>
+            <li>Annual membership contribution</li>
+            <li>Cooperative Education Fund contribution</li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <p style="color:var(--gray-500);margin-bottom:20px;">Ready to take the next step? Contact us for the latest fee schedule and to begin your membership journey.</p>
+        <a class="btn btn-primary btn-lg" href="#contact" onclick="navigateTo('contact');return false;">📩 Send Membership Inquiry</a>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-membership -->
+
+
+<!-- ============================================================
+     PRODUCTS PAGE
+     ============================================================ -->
+<section id="page-products" class="page-section" aria-label="Products">
+
+  <div class="products-hero">
+    <div class="container">
+      <div class="section-label dark">Products</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Sustainable Products Marketplace</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;max-width:560px;margin:0 auto;">Every product sold at ZGICC is locally sourced, sustainably produced, and supports the livelihood of Filipino communities.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="products-controls">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="product-search" placeholder="Search products..." aria-label="Search products" />
+        </div>
+        <div class="filter-tabs" role="group" aria-label="Filter by category">
+          <button class="filter-tab active" data-cat="all">All Products</button>
+          <button class="filter-tab" data-cat="construction">🏗️ Construction</button>
+          <button class="filter-tab" data-cat="fashion">👜 Fashion</button>
+          <button class="filter-tab" data-cat="decor">🎋 Decor</button>
+          <button class="filter-tab" data-cat="food">🌾 Food</button>
+          <button class="filter-tab" data-cat="giveaways">🎁 Giveaways</button>
+        </div>
+      </div>
+
+      <div id="products-grid" class="products-grid" aria-live="polite">
+        <!-- Products rendered by JS -->
+        <div style="grid-column:1/-1;text-align:center;padding:48px;color:var(--gray-400);">
+          <div style="font-size:2rem;margin-bottom:12px;">🌿</div>
+          Loading products...
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <p style="color:var(--gray-500);font-size:0.9rem;">Can't find what you're looking for? Contact us — we may be able to source it!</p>
+        <a class="btn btn-outline mt-4" href="#contact" onclick="navigateTo('contact');return false;" style="margin-top:16px;">Request a Product</a>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-products -->
+
+
+<!-- ============================================================
+     PROGRAMS PAGE
+     ============================================================ -->
+<section id="page-programs" class="page-section" aria-label="Programs">
+
+  <div class="programs-hero">
+    <div class="container">
+      <div class="section-label dark">Programs</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Our Programs & Initiatives</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;max-width:580px;margin:0 auto;">Beyond selling products, ZGICC runs community-centered programs that create lasting impact through education, livelihood, and environmental stewardship.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="programs-grid">
+        <div class="program-card reveal">
+          <div class="program-icon">🌾</div>
+          <div class="program-title">Community Livelihood Program</div>
+          <p class="program-desc">Providing sustainable income opportunities for marginalized communities by integrating them as suppliers and producers in the ZGICC supply chain.</p>
+          <ul class="program-features">
+            <li>Skills training for local artisans</li>
+            <li>Fair pricing for local producers</li>
+            <li>Women-led enterprise support</li>
+            <li>Barangay partnership opportunities</li>
+          </ul>
+        </div>
+        <div class="program-card reveal reveal-delay-1">
+          <div class="program-icon">🌍</div>
+          <div class="program-title">Environmental Education Program</div>
+          <p class="program-desc">Raising awareness about sustainability, circular economy, and responsible consumption through workshops, seminars, and school partnerships.</p>
+          <ul class="program-features">
+            <li>School outreach programs</li>
+            <li>Eco-literacy workshops</li>
+            <li>Waste reduction campaigns</li>
+            <li>Community clean-up drives</li>
+          </ul>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon">🛒</div>
+          <div class="program-title">Green Marketplace Program</div>
+          <p class="program-desc">Building a comprehensive marketplace platform that connects sustainable local producers with environmentally-conscious consumers.</p>
+          <ul class="program-features">
+            <li>Online & physical store operations</li>
+            <li>Local producer onboarding</li>
+            <li>Product certification support</li>
+            <li>Fair trade compliance</li>
+          </ul>
+        </div>
+        <div class="program-card reveal reveal-delay-1">
+          <div class="program-icon">🏢</div>
+          <div class="program-title">Corporate Social Responsibility (CSR)</div>
+          <p class="program-desc">Partnering with businesses to fulfill their CSR mandates through sustainable product procurement, employee engagement, and community investment.</p>
+          <ul class="program-features">
+            <li>Eco-friendly corporate giveaways</li>
+            <li>Employee volunteer programs</li>
+            <li>CSR report support</li>
+            <li>Impact measurement & reporting</li>
+          </ul>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon">🤲</div>
+          <div class="program-title">Volunteerism Program</div>
+          <p class="program-desc">Engaging community members, students, and professionals as volunteers who contribute their time, skills, and energy to the cooperative mission.</p>
+          <ul class="program-features">
+            <li>Community outreach volunteering</li>
+            <li>Skills-based volunteering</li>
+            <li>Volunteer recognition program</li>
+            <li>OJT & internship program</li>
+          </ul>
+        </div>
+        <div class="program-card reveal reveal-delay-1">
+          <div class="program-icon">📊</div>
+          <div class="program-title">Sustainable Business Development</div>
+          <p class="program-desc">Training members and partner communities to establish and grow their own sustainable micro-enterprises aligned with cooperative values.</p>
+          <ul class="program-features">
+            <li>Business planning workshops</li>
+            <li>Access to cooperative microfinance</li>
+            <li>Mentorship by cooperative leaders</li>
+            <li>Market linkage support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <h2>Get Involved in Our Programs</h2>
+      <p>Whether you want to volunteer, participate, or support our programs, we welcome your involvement.</p>
+      <div class="cta-buttons">
+        <a class="btn btn-secondary btn-lg" href="#contact" onclick="navigateTo('contact');return false;">📩 Inquire About Programs</a>
+        <a class="btn btn-gold btn-lg" href="#membership" onclick="navigateTo('membership');return false;">🤝 Become a Member</a>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-programs -->
+
+
+<!-- ============================================================
+     PARTNERS PAGE
+     ============================================================ -->
+<section id="page-partners" class="page-section" aria-label="Partners">
+
+  <div class="partners-hero">
+    <div class="container">
+      <div class="section-label dark">Partners</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Partner With Us</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;max-width:580px;margin:0 auto;">ZGICC welcomes partnerships with organizations that share our commitment to sustainability, community development, and cooperative enterprise.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Partnership Types</div>
+        <h2 class="text-h2">Who We Partner With</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="partner-types-grid reveal">
+        <div class="partner-type-card">
+          <div class="partner-type-icon">🏫</div>
+          <div class="partner-type-title">Schools & Universities</div>
+          <p class="partner-type-desc">Academic partnerships for environmental education, OJT programs, research collaboration, and youth engagement in sustainability.</p>
+        </div>
+        <div class="partner-type-card">
+          <div class="partner-type-icon">🏘️</div>
+          <div class="partner-type-title">Barangays & LGUs</div>
+          <p class="partner-type-desc">Local government partnerships for community livelihood programs, waste management initiatives, and barangay-level distribution networks.</p>
+        </div>
+        <div class="partner-type-card">
+          <div class="partner-type-icon">🏢</div>
+          <div class="partner-type-title">Businesses & Corporations</div>
+          <p class="partner-type-desc">Corporate partnerships for sustainable procurement, green supply chain integration, CSR programs, and eco-friendly corporate giveaways.</p>
+        </div>
+        <div class="partner-type-card">
+          <div class="partner-type-icon">🌐</div>
+          <div class="partner-type-title">NGOs & Civil Society</div>
+          <p class="partner-type-desc">Collaborative programs with NGOs for marginalized community empowerment, environmental advocacy, and social enterprise development.</p>
+        </div>
+        <div class="partner-type-card">
+          <div class="partner-type-icon">🏛️</div>
+          <div class="partner-type-title">Government Agencies</div>
+          <p class="partner-type-desc">Program alignment with DOLE, DTI, DA, DENR, CDA, and other agencies for livelihood, environment, and cooperative development support.</p>
+        </div>
+        <div class="partner-type-card">
+          <div class="partner-type-icon">💼</div>
+          <div class="partner-type-title">Social Enterprises</div>
+          <p class="partner-type-desc">Cross-cooperative alliances and social enterprise partnerships for shared resources, markets, and community impact amplification.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership Benefits -->
+  <section class="section-pad bg-gray-50">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-label">Why Partner with Us</div>
+        <h2 class="text-h2">Partnership Benefits</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="partner-benefits reveal">
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">🌿</div>
+          <div class="partner-benefit-title">Sustainability Credentials</div>
+          <p class="partner-benefit-text">Align your brand with verified sustainable and eco-friendly practices recognized in the community.</p>
+        </div>
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">🤝</div>
+          <div class="partner-benefit-title">Community Impact</div>
+          <p class="partner-benefit-text">Directly contribute to livelihood creation, environmental education, and community empowerment.</p>
+        </div>
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">📊</div>
+          <div class="partner-benefit-title">Impact Reporting</div>
+          <p class="partner-benefit-text">Receive documented social and environmental impact reports for your CSR and sustainability reporting needs.</p>
+        </div>
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">🏆</div>
+          <div class="partner-benefit-title">Brand Visibility</div>
+          <p class="partner-benefit-text">Gain recognition as a sustainability champion through cooperative newsletters, events, and marketing materials.</p>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <a class="btn btn-primary btn-lg" href="#contact" onclick="navigateTo('contact');return false;">🤝 Become a Partner</a>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-partners -->
+
+
+<!-- ============================================================
+     NEWS PAGE
+     ============================================================ -->
+<section id="page-news" class="page-section" aria-label="News and Updates">
+
+  <div class="news-hero">
+    <div class="container">
+      <div class="section-label dark">News & Updates</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Latest from ZGICC</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;max-width:560px;margin:0 auto;">Stay updated on cooperative news, product launches, community programs, and environmental stories from Zamboanga and Mindanao.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="news-grid reveal">
+
+        <article class="news-card">
+          <div class="news-card-image" style="background:linear-gradient(135deg,#0d3318,#1a5c2e);">
+            🌿
+            <div class="news-tag">Announcement</div>
+          </div>
+          <div class="news-card-body">
+            <div class="news-date">June 2025</div>
+            <h3 class="news-title">ZGICC Officially Begins Organizing Its Founding Members</h3>
+            <p class="news-excerpt">The Zamboanga Green Innovation Consumers Cooperative has formally commenced its member organization drive, inviting community members, local producers, and sustainability advocates to become founding members.</p>
+            <span class="news-read-more">Read more →</span>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="background:linear-gradient(135deg,#5a3e00,#d4a017);">
+            🏗️
+            <div class="news-tag">Products</div>
+          </div>
+          <div class="news-card-body">
+            <div class="news-date">May 2025</div>
+            <h3 class="news-title">Compressed Earth Block Production Begins Through ZGIH Partnership</h3>
+            <p class="news-excerpt">In collaboration with the Zamboanga Green Innovation Hub, ZGICC announces the pilot production of compressed earth blocks — an eco-friendly, locally-sourced building material for sustainable construction.</p>
+            <span class="news-read-more">Read more →</span>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="background:linear-gradient(135deg,#0d3318,#2d7a4e);">
+            🤝
+            <div class="news-tag">Partnership</div>
+          </div>
+          <div class="news-card-body">
+            <div class="news-date">April 2025</div>
+            <h3 class="news-title">ZGICC Opens Doors to Barangay-Level Partnerships in Zamboanga</h3>
+            <p class="news-excerpt">The cooperative is now actively seeking partnership agreements with barangay local government units to establish community-level distribution points and livelihood programs across Zamboanga City.</p>
+            <span class="news-read-more">Read more →</span>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="background:linear-gradient(135deg,#5a3e1b,#8B6914);">
+            🎋
+            <div class="news-tag">Community</div>
+          </div>
+          <div class="news-card-body">
+            <div class="news-date">March 2025</div>
+            <h3 class="news-title">Local Artisans Join ZGICC's Handwoven Product Line as Partner Producers</h3>
+            <p class="news-excerpt">A group of skilled abaca weavers from Zamboanga's indigenous communities have been onboarded as partner producers, creating a sustainable income stream while preserving traditional craft.</p>
+            <span class="news-read-more">Read more →</span>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="background:linear-gradient(135deg,#2a5c3a,#4a8a5e);">
+            🌍
+            <div class="news-tag">Environment</div>
+          </div>
+          <div class="news-card-body">
+            <div class="news-date">February 2025</div>
+            <h3 class="news-title">ZGICC Launches Circular Economy Awareness Campaign in Zamboanga Schools</h3>
+            <p class="news-excerpt">In partnership with local public schools, ZGICC conducted circular economy and zero-waste workshops reaching over 200 students in Zamboanga City as part of its Environmental Education Program.</p>
+            <span class="news-read-more">Read more →</span>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="background:linear-gradient(135deg,#0a2612,#1e7a3c);">
+            📋
+            <div class="news-tag">Cooperative</div>
+          </div>
+          <div class="news-card-body">
+            <div class="news-date">January 2025</div>
+            <h3 class="news-title">ZGICC Submits CDA Registration Documents — Awaiting Official Approval</h3>
+            <p class="news-excerpt">ZGICC has completed and submitted all required documentation for its registration with the Cooperative Development Authority. The cooperative is currently in the review stage and expects approval in the coming months.</p>
+            <span class="news-read-more">Read more →</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-news -->
+
+
+<!-- ============================================================
+     FAQ PAGE
+     ============================================================ -->
+<section id="page-faq" class="page-section" aria-label="Frequently Asked Questions">
+
+  <div class="faq-hero">
+    <div class="container">
+      <div class="section-label dark">FAQ</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Frequently Asked Questions</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;max-width:560px;margin:0 auto;">Everything you need to know about ZGICC — from membership and products to ordering and cooperative principles.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="faq-cats reveal">
+        <button class="faq-cat-btn active" data-cat="all">All Questions</button>
+        <button class="faq-cat-btn" data-cat="membership">Membership</button>
+        <button class="faq-cat-btn" data-cat="products">Products</button>
+        <button class="faq-cat-btn" data-cat="ordering">Ordering & Delivery</button>
+        <button class="faq-cat-btn" data-cat="cooperative">Cooperative</button>
+        <button class="faq-cat-btn" data-cat="volunteer">Volunteerism</button>
+      </div>
+
+      <div class="faq-list reveal">
+
+        <div class="faq-item" data-cat="cooperative">
+          <div class="faq-question">What is ZGICC?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>ZGICC (Zamboanga Green Innovation Consumers Cooperative) is a community-owned cooperative that markets, distributes, and sells sustainable products developed in partnership with the Zamboanga Green Innovation Hub (ZGIH). We are currently completing our registration with the Cooperative Development Authority (CDA).</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="cooperative">
+          <div class="faq-question">Is ZGICC officially registered?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>ZGICC is currently in the process of registering with the Cooperative Development Authority (CDA). Our registration is actively being processed. While awaiting approval, we continue to organize members, develop products, and prepare for full operations. We will announce our official CDA registration number once received.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="cooperative">
+          <div class="faq-question">What is the relationship between ZGICC and ZGIH?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>ZGIH (Zamboanga Green Innovation Hub) is the research and innovation partner that develops sustainable products and technologies. ZGICC is the commercial and distribution arm that brings these products to market through a cooperative structure. ZGIH innovates; ZGICC commercializes — both are independent but deeply complementary organizations.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="membership">
+          <div class="faq-question">Who can become a member of ZGICC?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>Any Filipino citizen, 18 years old and above, who is a consumer of cooperative products and services, and who agrees to uphold cooperative principles may become a member. ZGICC does not discriminate based on gender, religion, political affiliation, or social status. We especially encourage women, indigenous peoples, and marginalized communities to join.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="membership">
+          <div class="faq-question">What are the benefits of being a Regular Member?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>Regular Members enjoy full voting rights in the General Assembly, eligibility for profit sharing (patronage dividends), member discounts on all cooperative products, the right to be elected to the Board of Directors, access to cooperative education and training programs, priority access to livelihood programs, and more. As a co-owner, you have a real voice in how the cooperative is run.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="membership">
+          <div class="faq-question">What is the difference between Regular and Associate membership?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>Regular Members have full ownership rights including voting privileges, eligibility for leadership positions, and profit-sharing. Associate Members have access to cooperative products and can participate in educational programs, but cannot vote or be elected to governance positions. Associate membership is a pathway to full Regular membership.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="products">
+          <div class="faq-question">What kinds of products does ZGICC sell?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>ZGICC carries five main product categories: Construction Materials (compressed earth blocks, bamboo panels), Fashion & Accessories (handwoven natural fiber products), Home Decor (artisan bamboo items, upcycled pieces), Food Products (organic muscovado sugar, native honey, and other locally-farmed goods), and Corporate Giveaways (customizable eco-friendly gift sets).</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="products">
+          <div class="faq-question">Are ZGICC products certified eco-friendly?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>ZGICC works toward sustainable and eco-responsible product standards. Products developed in partnership with ZGIH go through review processes to ensure they meet environmental standards. We are also working toward formal eco-certification for our product lines. Specific certification details are available on each product's information sheet.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="ordering">
+          <div class="faq-question">How can I order ZGICC products?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>Currently, you can inquire and place orders through our contact form, email, or by visiting our office. We are actively developing our online ordering system, which will allow easy browsing and purchasing directly from this website. We'll announce when online ordering becomes available.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="ordering">
+          <div class="faq-question">Do you deliver outside Zamboanga City?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>We primarily serve Zamboanga City and nearby areas at this stage. For orders outside the immediate area, please contact us to discuss delivery arrangements. We are building our distribution network and plan to expand service coverage as the cooperative grows.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="volunteer">
+          <div class="faq-question">Can I volunteer with ZGICC?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely! ZGICC welcomes volunteers who share our values and want to contribute their time, skills, and energy. Volunteer opportunities include community outreach, events, skills-based volunteering (marketing, IT, legal, etc.), teaching, and more. Contact us to express your interest and we'll match you with a suitable volunteer role.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-cat="volunteer">
+          <div class="faq-question">Do you accept OJT students or interns?
+            <div class="faq-icon">+</div>
+          </div>
+          <div class="faq-answer">
+            <p>Yes! ZGICC welcomes OJT (On-the-Job Training) students from schools and universities. We offer meaningful internship experiences in cooperative management, marketing, sustainability, community development, and more. Contact us with your school endorsement letter to get started.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-12">
+        <p style="color:var(--gray-500);">Still have questions? We're happy to help.</p>
+        <a class="btn btn-primary mt-4" href="#contact" onclick="navigateTo('contact');return false;" style="margin-top:16px;">📩 Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-faq -->
+
+
+<!-- ============================================================
+     CONTACT PAGE
+     ============================================================ -->
+<section id="page-contact" class="page-section" aria-label="Contact">
+
+  <div class="contact-hero">
+    <div class="container">
+      <div class="section-label dark">Contact</div>
+      <h1 class="text-h1 text-white" style="margin-bottom:16px;">Get in Touch</h1>
+      <div class="divider center gold"></div>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;max-width:560px;margin:0 auto;">Whether you want to become a member, inquire about products, discuss partnership opportunities, or just say hello — we'd love to hear from you.</p>
+    </div>
+  </div>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-grid reveal">
+
+        <!-- Contact Info -->
+        <div>
+          <h2 class="text-h3" style="margin-bottom:8px;">Contact Information</h2>
+          <div class="divider"></div>
+          <p style="color:var(--gray-500);margin-bottom:28px;">Reach us through any of the following channels. We aim to respond within 1-2 business days.</p>
+
+          <div class="contact-info-cards">
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📍</div>
+              <div>
+                <div class="contact-info-label">Office Location</div>
+                <div class="contact-info-value">Zamboanga City, Mindanao, Philippines</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📧</div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-value">info@zgicc.coop</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📞</div>
+              <div>
+                <div class="contact-info-label">Phone / Viber</div>
+                <div class="contact-info-value">Contact us for our number</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">🕐</div>
+              <div>
+                <div class="contact-info-label">Office Hours</div>
+                <div class="contact-info-value">Monday–Friday, 8:00 AM – 5:00 PM</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 8px;">
+            <p style="font-size:0.85rem;color:var(--gray-400);margin-bottom:12px;">Connect with us on social media:</p>
+            <div class="social-links">
+              <a class="social-link" href="#" aria-label="Facebook" title="Facebook">f</a>
+              <a class="social-link" href="#" aria-label="Messenger" title="Messenger">m</a>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <span>🗺️</span>
+            <span>Zamboanga City, Mindanao</span>
+            <span style="font-size:0.78rem;opacity:0.7;">Map will be available soon</span>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-card">
+          <h3 class="text-h3" style="margin-bottom:6px;">Send Us a Message</h3>
+          <p style="color:var(--gray-500);font-size:0.9rem;margin-bottom:24px;">Fill out this form and we'll get back to you as soon as possible.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Full Name *</label>
+                <input class="form-input" type="text" id="contact-name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email Address *</label>
+                <input class="form-input" type="email" id="contact-email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-inquiry">Inquiry Type</label>
+              <select class="form-select" id="contact-inquiry">
+                <option value="">Select inquiry type</option>
+                <option value="membership">Membership Application</option>
+                <option value="product">Product Inquiry</option>
+                <option value="partnership">Partnership Opportunity</option>
+                <option value="volunteer">Volunteering / OJT</option>
+                <option value="program">Programs & Events</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inquiry-subject">Subject *</label>
+              <input class="form-input" type="text" id="inquiry-subject" placeholder="What is this about?" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inquiry-message">Message *</label>
+              <textarea class="form-textarea" id="inquiry-message" placeholder="Tell us how we can help you..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message 📩</button>
+          </form>
+
+          <div class="form-success" id="form-success" role="alert">
+            <div style="font-size:2rem;margin-bottom:12px;">✅</div>
+            <h4 style="font-weight:700;margin-bottom:8px;">Message Sent!</h4>
+            <p style="font-size:0.9rem;">Thank you for reaching out. We'll get back to you within 1-2 business days.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</section><!-- /page-contact -->
+
+</main><!-- /main-content -->
+
+
+<!-- ============================================================
+     PRODUCT MODAL
+     ============================================================ -->
+<div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Product details">
+  <div id="product-modal" class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close modal">✕</button>
+    <div class="modal-image" style="font-size:5rem;">
+      <span class="emoji">🌿</span>
+    </div>
+    <div class="modal-body">
+      <div class="modal-category"></div>
+      <h2 class="modal-title"></h2>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+        <div class="modal-price"></div>
+        <span class="modal-badge" style="background:var(--green-600);color:white;font-size:0.72rem;font-weight:700;padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;"></span>
+      </div>
+      <p class="modal-desc"></p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <button class="btn btn-primary modal-inquire-btn">📩 Inquire About This Product</button>
+        <button class="btn btn-outline" onclick="closeModal()">Continue Shopping</button>
+      </div>
+      <p style="margin-top:20px;font-size:0.82rem;color:var(--gray-400);">💡 Member pricing available. <a href="#membership" onclick="closeModal();navigateTo('membership');return false;" style="color:var(--green-600);font-weight:600;">Join ZGICC</a> for exclusive discounts.</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/logo.jpg" alt="ZGICC Logo" loading="lazy" />
+          <div class="footer-logo-text">
+            ZGICC
+            <span>Consumers Cooperative</span>
+          </div>
+        </div>
+        <p class="footer-desc">Zamboanga Green Innovation Consumers Cooperative — empowering communities through sustainable enterprise, cooperative ownership, and environmental stewardship in Mindanao.</p>
+        <div class="footer-cda-notice">
+          📋 Registration with the Cooperative Development Authority (CDA) is currently in process.
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home"       onclick="navigateTo('home');return false;">Home</a></li>
+          <li><a href="#about"      onclick="navigateTo('about');return false;">About ZGICC</a></li>
+          <li><a href="#membership" onclick="navigateTo('membership');return false;">Membership</a></li>
+          <li><a href="#products"   onclick="navigateTo('products');return false;">Products</a></li>
+          <li><a href="#programs"   onclick="navigateTo('programs');return false;">Programs</a></li>
+          <li><a href="#partners"   onclick="navigateTo('partners');return false;">Partners</a></li>
+          <li><a href="#news"       onclick="navigateTo('news');return false;">News</a></li>
+          <li><a href="#faq"        onclick="navigateTo('faq');return false;">FAQ</a></li>
+          <li><a href="#contact"    onclick="navigateTo('contact');return false;">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products" onclick="navigateTo('products');state.activeCategory='construction';return false;">Construction Materials</a></li>
+          <li><a href="#products" onclick="navigateTo('products');state.activeCategory='fashion';return false;">Fashion & Accessories</a></li>
+          <li><a href="#products" onclick="navigateTo('products');state.activeCategory='decor';return false;">Home Decor</a></li>
+          <li><a href="#products" onclick="navigateTo('products');state.activeCategory='food';return false;">Food Products</a></li>
+          <li><a href="#products" onclick="navigateTo('products');state.activeCategory='giveaways';return false;">Corporate Giveaways</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Stay Connected</h4>
+        <p style="font-size:0.85rem;margin-bottom:4px;">Get updates on cooperative news, products, and events.</p>
+        <div class="footer-newsletter">
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address" aria-label="Newsletter email" />
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+        <div style="margin-top:24px;">
+          <h4 style="margin-bottom:12px;">Connect With Us</h4>
+          <div class="social-links">
+            <a class="social-link" href="#" aria-label="Facebook" title="Facebook" style="font-size:0.9rem;font-weight:800;">f</a>
+            <a class="social-link" href="#" aria-label="Messenger" title="Messenger" style="font-size:0.9rem;font-weight:800;">m</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%;">
+      <p class="footer-copyright">© 2025 Zamboanga Green Innovation Consumers Cooperative (ZGICC). All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cooperative Bylaws</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+</body>
+</html>

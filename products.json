@@ -1,0 +1,114 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Compressed Earth Blocks",
+      "category": "construction",
+      "price": 12.50,
+      "unit": "per piece",
+      "description": "Locally-sourced compressed earth blocks for sustainable construction. Durable, fire-resistant, and eco-friendly.",
+      "badge": "Bestseller",
+      "available": true,
+      "image_color": "#8B6914"
+    },
+    {
+      "id": 2,
+      "name": "Bamboo Construction Panels",
+      "category": "construction",
+      "price": 850,
+      "unit": "per panel",
+      "description": "Engineered bamboo panels ideal for walls, flooring, and roofing. Stronger than steel by weight.",
+      "badge": "Eco-Certified",
+      "available": true,
+      "image_color": "#5a8a3c"
+    },
+    {
+      "id": 3,
+      "name": "Natural Fiber Tote Bag",
+      "category": "fashion",
+      "price": 280,
+      "unit": "per piece",
+      "description": "Handwoven tote bags from locally-sourced natural fibers. Each piece supports local artisans.",
+      "badge": "Handmade",
+      "available": true,
+      "image_color": "#c9a96e"
+    },
+    {
+      "id": 4,
+      "name": "Abaca Woven Accessories",
+      "category": "fashion",
+      "price": 450,
+      "unit": "per set",
+      "description": "Premium abaca woven accessories including bags, wallets, and pouches. Naturally dyed.",
+      "badge": "Fair Trade",
+      "available": true,
+      "image_color": "#a0785a"
+    },
+    {
+      "id": 5,
+      "name": "Bamboo Table Centerpiece",
+      "category": "decor",
+      "price": 650,
+      "unit": "per piece",
+      "description": "Artisan-crafted bamboo centerpiece for homes and offices. Minimalist design meets natural beauty.",
+      "badge": "Artisan",
+      "available": true,
+      "image_color": "#7baa5e"
+    },
+    {
+      "id": 6,
+      "name": "Recycled Glass Vase",
+      "category": "decor",
+      "price": 380,
+      "unit": "per piece",
+      "description": "Upcycled glass vases with natural rope accents. Each piece is unique.",
+      "badge": "Upcycled",
+      "available": true,
+      "image_color": "#6db0c8"
+    },
+    {
+      "id": 7,
+      "name": "Organic Muscovado Sugar",
+      "category": "food",
+      "price": 95,
+      "unit": "per 500g",
+      "description": "Pure unrefined muscovado sugar from local farms. No additives, no bleaching, naturally nutritious.",
+      "badge": "Organic",
+      "available": true,
+      "image_color": "#8B4513"
+    },
+    {
+      "id": 8,
+      "name": "Native Honey (Raw)",
+      "category": "food",
+      "price": 320,
+      "unit": "per 250ml",
+      "description": "Wild-harvested native honey from forest bees. Rich in antioxidants and natural enzymes.",
+      "badge": "Wild Harvest",
+      "available": true,
+      "image_color": "#d4a017"
+    },
+    {
+      "id": 9,
+      "name": "Green Gift Box Set",
+      "category": "giveaways",
+      "price": 850,
+      "unit": "per box",
+      "description": "Curated set of eco-friendly products perfect for corporate giveaways. Customizable with your brand.",
+      "badge": "Customizable",
+      "available": true,
+      "image_color": "#2d7a4e"
+    },
+    {
+      "id": 10,
+      "name": "Bamboo Stationery Set",
+      "category": "giveaways",
+      "price": 550,
+      "unit": "per set",
+      "description": "Eco desk set including bamboo pen, notepad, and card holder. Ideal for corporate events.",
+      "badge": "Corporate Ready",
+      "available": true,
+      "image_color": "#5c8a3c"
+    }
+  ]
+}
